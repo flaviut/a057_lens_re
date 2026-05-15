@@ -1,0 +1,35 @@
+# --- Logs / regenerable output ---
+dryrun.log
+*.log
+
+# --- Ghidra project (binary, has user lock dirs, noisy diffs) ---
+# Export a Ghidra Archive (.gar) instead and commit that to resume RE later.
+ghidra_proj/
+*.rep/
+*.lock
+*.lock~
+
+# --- Microsoft redistributables shipped with the updater (generic, not RE work) ---
+Update_A057_150500_Ver04/MFC90U.DLL
+Update_A057_150500_Ver04/mfc100u.dll
+Update_A057_150500_Ver04/msvcp100.dll
+Update_A057_150500_Ver04/msvcp90.dll
+Update_A057_150500_Ver04/msvcr100.dll
+Update_A057_150500_Ver04/msvcr90.dll
+Update_A057_150500_Ver04/Microsoft.VC90.*.manifest
+
+# --- Editor / local config ---
+.idea/
+.vscode/
+.claude
+
+# --- Python ---
+__pycache__/
+*.pyc
+
+# NOTE: pcaps here (camera_only.pcapng, "camera dump during upgrade.pcapng")
+# were verified to contain ONLY camera/firmware-tool USB devices.
+# Do NOT commit any full-bus USB capture that includes mouse/keyboard traffic:
+*_full.pcapng
+*full*.pcap*
+usb_all*.pcap*

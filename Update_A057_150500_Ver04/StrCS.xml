@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>版本信息</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>版本信息 (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>进程</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>连接相机和电脑</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>查看版本</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>向相机传送数据</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>运行更新</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>更新信息</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>当前版本：</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>更新后的版本：</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>下一步</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>运行</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>完成</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>正在验证带有更新装载镜头的相机和电脑的连接。\n请稍候...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>正在传送数据。\n请勿拔出USB电缆或关闭相机电源。</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>完成以下步骤，使用 USB 电缆将适用于此更新的带有镜头的相机连接到电脑。\n\n1.打开相机电源。\n2.从相机菜单的 [设置] 中选择 [USB 连接]，确认该连接方式设定为 [海量存储器]。\n如果使用的是 QX 系列相机，不需要执行步骤 2。\n3.使用 USB 电缆将相机连接到电脑。\n4.完成连接后，单击 [下一步] 按钮。</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>查看更新版本。\n\n单击[下一步]键。</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>确认屏幕左下角的[更新信息]的版本。\n\n如果版本没有问题，单击[下一步]键。\n从这里起，无法取消更新。</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>然后，运行相机的更新进程。请查看相机显示屏。\n如果使用的是 QX 系列相机，请等待直至相机电源自动关闭。\n更新进程完成后，关闭该软件。</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>程序部分损坏。\n重新下载程序。</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>无法更新。\n完成以下步骤以再次进行更新。\n\n1.单击电脑屏幕右下角任务栏中的[安全删除硬件]图标，安全删除硬件。删除过程中，请保持与USB电缆连接的状态。\n\n2.如果使用的是电池，从相机中卸下电池，重新插入电池，然后重新打开相机电源。\n\n如果使用的是交流电源适配器，从相机断开交流电源适配器，重新插入交流电源适配器，然后重新打开相机电源。\n\n3.关闭并重新启动软件，然后重新运行更新。</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>相机和电脑可能在断开状态。\n\n确认是否由USB电缆连接着相机和电脑，并点击[下一步]键。</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>找不到适用于此更新的相机。请确认以下各项。\n\n1.断开 USB 电缆与相机的连接，从相机菜单的 [设置] 中选择 [USB 连接]，确认该连接方式设定为 [海量存储器]。\n如果使用的是 QX 系列相机，不需要执行步骤 1。\n2.确认使用 USB 电缆连接着相机与电脑。\n3.确认后，单击 [下一步] 按钮。</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>相机的电池电量低。对电池充电，然后从头开始重新操作。</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>相机电池有问题。交换电池后重新开始。</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>电池已装入相机。请取出电池，然后单击[下一步]按钮。</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>交流适配器未连接至相机。连接交流适配器，然后单击[下一步]按钮。</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>存储卡已插入相机。请取出存储卡，然后单击[下一步]按钮。</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>数据损坏，更新进程中止。\n再次下载该程序。\n\n单击电脑屏幕右下角任务栏的 [安全删除硬件] 图标，安全地删除硬件，然后断开 USB 电缆连接。</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>此更新不适用于您的镜头。更新进程中止。\n\n单击电脑屏幕右下角任务栏的 [安全删除硬件] 图标，安全地删除硬件，然后断开 USB 电缆连接。</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>无需进行更新。因为您的版本已是较新或最新版本。更新进程中止。\n\n单击电脑屏幕右下角任务栏中的[安全删除硬件]图标，安全删除硬件，然后断开USB插头连接。</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>要使用该程序，需要具有管理权限。</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

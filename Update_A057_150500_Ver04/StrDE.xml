@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Versions-Info</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Versions-Info (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Fortschritt</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Kamera und Computer verbinden</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Version überprüfen</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Daten an Kamera übertragen</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Update durchführen</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Update-Info</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Aktuelle Version:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Version nach dem Update:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Weiter</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Starten</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Beenden</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Prüfen Sie die Kamera-Computer-Verbindung mit dem für das Update angebrachte Objektiv. \nBitte warten...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Daten werden übertragen. \nNicht das USB-Kabel trennen oder die Kamera ausschalten.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Führen Sie die folgenden Schritte durch, um die Kamera mit dem Objektiv für dieses Update über ein USB-Kabel mit dem Computer zu verbinden.\n\n1.Schalten Sie die Kamera ein.\n2.Wählen Sie im Kamera-Menü die Option [USB-Verbindung] unter [Einstellung] aus, und prüfen Sie, ob als Verbindungsmethode [Massenspeicher] festgelegt ist.\nWenn Sie eine Kamera der QX-Reihe verwenden, ist Schritt 2 nicht erforderlich.\n3.Verbinden Sie die Kamera über das USB-Kabel mit dem Computer.\n4.Klicken Sie auf die Schaltfläche [Weiter], wenn die Verbindung hergestellt wurde.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Überprüfen Sie die Update-Version. \n\nKlicken Sie auf die Schaltfläche [Weiter].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Überprüfen Sie die Version unter [Update-Info] in der unteren linken Ecke des Bildschirms. \n\nWenn es kein Problem mit der Version gibt, klicken Sie auf die Schaltfläche [Weiter]. \nNach diesem Punkt kann das Update nicht mehr abgebrochen werden.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Führen Sie als Nächstes den Updatevorgang mit der Kamera durch. Sehen Sie auf das Display der Kamera.\nWenn Sie eine Kamera der QX-Reihe verwenden, warten Sie, bis sich die Kamera automatisch ausschaltet.\nSchließen Sie nach Abschluss des Updatevorgangs die Software.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>Das Programm ist teilweise beschädigt. \nLaden Sie das Programm erneut herunter.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Es konnte kein Update durchgeführt werden. \nFühren Sie die folgenden Schritte durch, um erneut ein Update durchzuführen. \n\n1.Entfernen Sie die Hardware sicher, indem Sie im Taskbereich in der unteren rechten Ecke des Computerbildschirms auf das Symbol [Hardware sicher entfernen] klicken. Lassen Sie dabei das USB-Kabel angeschlossen. \n\n2.Wenn Sie einen Akku verwenden, entfernen Sie ihn aus der Kamera, setzen Sie ihn wieder ein und schalten Sie die Kamera erneut ein. \n\nWenn Sie ein Netzteil verwenden, trennen Sie das Netzteil von der Kamera, schließen Sie es wieder an und schalten Sie die Kamera ein. \n\n3.Schließen Sie die Software, starten Sie sie neu und führen Sie das Update erneut durch.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>Die Kamera und der Computer wurden möglicherweise getrennt. \n\nPrüfen Sie, ob die Kamera und der Computer über das USB-Kabel verbunden sind, und klicken Sie auf die Schaltfläche [Weiter].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Es wurde keine Kamera für dieses Update gefunden. Prüfen Sie die folgenden Punkte.\n\n1.Trennen Sie das USB-Kabel von der Kamera, wählen Sie im Kamera-Menü die Option [USB-Verbindung] unter [Einstellung] aus, und prüfen Sie, ob als Verbindungsmethode [Massenspeicher] festgelegt ist.\nWenn Sie eine Kamera der QX-Reihe verwenden, ist Schritt 1 nicht erforderlich.\n2.Vergewissern Sie sich, dass Kamera und Computer über ein USB-Kabel verbunden sind.\n3.Klicken Sie anschließend auf die Schaltfläche [Weiter].</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>Der Akku der Kamera ist schwach. Laden Sie den Akku und führen Sie den Vorgang erneut aus.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>Es gibt ein Problem mit dem Akku der Kamera. Tauschen Sie den Akku aus, und beginnen Sie von vorn.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>Der Akku ist in die Kamera eingesetzt. Entfernen Sie den Akku und klicken Sie dann auf die Schaltfläche [Weiter].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>Das Netzteil ist nicht an Ihre Kamera angeschlossen. Schließen Sie das Netzteil an und klicken Sie dann auf die Schaltfläche [Weiter].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>Die Speicherkarte ist in die Kamera eingesetzt. Entfernen Sie die Speicherkarte und klicken Sie dann auf die Schaltfläche [Weiter].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>Die Daten sind beschädigt, und der Updatevorgang wird abgebrochen.\nLaden Sie das Programm erneut herunter.\n\nKlicken Sie auf das Symbol [Hardware sicher entfernen] im Taskbereich in der unteren rechten Ecke des Computerbildschirms, um die Hardware sicher zu entfernen, und trennen Sie das USB-Kabel.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>Das Update ist für Ihr Objektiv nicht verfügbar. Der Updatevorgang wird abgebrochen.\n\nKlicken Sie auf das Symbol [Hardware sicher entfernen] im Taskbereich in der unteren rechten Ecke des Computerbildschirms, um die Hardware sicher zu entfernen, und trennen Sie das USB-Kabel.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>Es ist kein Update erforderlich, da Ihre Version neuer oder bereits aktuell ist. Der Update-Vorgang wird abgebrochen.    \n\nEntfernen Sie die Hardware sicher, indem Sie im Taskbereich in der unteren rechten Ecke des Computerbildschirms auf das Symbol [Hardware sicher entfernen] klicken, und ziehen Sie den USB-Stecker ab.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Administratorrechte sind zum Ausführen dieses Programms erforderlich.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

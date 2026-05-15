@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>版本資訊</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>版本資訊 (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>進度</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>連接相機和電腦</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>查看版本</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>將資料傳輸到相機</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>執行更新</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>更新資訊</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>目前版本：</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>更新後的版本：</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>下一步</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>執行</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>結束</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>正在驗證帶有更新掛接鏡頭的相機和電腦的連線。\n請稍等...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>正在傳輸資料。\n請勿拔出USB纜線或關閉相機電源。</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>完成以下步驟，用 USB 纜線將帶有適用此更新的鏡頭的相機連接至電腦。\n\n1.開啟相機。\n2.從相機功能表的 [設定] 中選取 [USB 連線]，並確認該連接方式已設定為 [大量儲存]。\n如果使用 QX 系列相機，則無需執行步驟 2。\n3.用 USB 纜線連接相機和電腦。\n4.完成連接後，按一下 [下一步] 按鈕。</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>查看更新版本。\n\n點擊[下一步]鍵。</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>確認螢幕左下角的[更新資訊]的版本。\n\n如果版本沒有問題，請點擊[下一步]鍵。\n從這里起，更新無法取消。</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>接下來，執行相機的更新程序。請查看相機顯示器。\n如果使用 QX 系列相機，請等待相機的電源自動關閉。\n更新程序完成後， 關閉該軟體。</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>本程式已部份損毀。\n請再次下載程式。</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>無法更新。\n完成以下步驟以再次更新。\n\n1.點擊電腦螢幕右下角工作列中的[安全地移除硬體]圖示，安全移除硬體。移除過程中，請保持與USB纜線連接的狀態。\n\n2.如果您使用的是電池，請從相機中取出電池，重新插入電池，然後再次開啟相機。\n\n如果您使用的是AC配接器，請從相機上卸除AC配接器，重新插入AC配接器，然後再次開啟相機。\n\n3.將軟體關閉後重新啟動，然後再次執行更新。</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>相機和電腦可能在斷開狀態。\n\n確認是否由USB纜線連接著相機和電腦，并點擊[下一步]鍵。</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>找不到適用於此更新的相機。請確認以下各項。\n\n1.請從相機拔除 USB 纜線，然後在相機功能表的 [設定] 中選取 [USB連線]，並確認該連接方式已設定為 [大量儲存]。\n如果使用 QX 系列相機，則無需執行步驟 1。\n2.確認是否由 USB 纜線連接著相機與電腦。\n3.確認後，按一下 [下一步] 按鈕。</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>相機的剩餘電力不足。請對電池充電並重新開始執行程式。</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>相機電池有問題。交換電池後重新開始。</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>電池已裝在相機中。請取下電池並點擊[下一步]鍵。</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>AC配接器並未連接到相機。請連接AC配接器並點擊[下一步]鍵。</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>記憶卡已插入相機中。請取出記憶卡，然後點擊[下一步]鍵。</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>資料已損毀，更新程序即將中止。\n請重新下載程式。\n\n按一下電腦螢幕右下角工作列中的 [安全地移除硬體] 圖示來安全地移除硬體，然後拔除 USB 纜線。</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>此更新不適用於您的鏡頭。更新程序即將中止。\n\n按一下電腦螢幕右下角工作列中的 [安全地移除硬體] 圖示來安全地移除硬體，然後拔除 USB 纜線。</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>不需要進行更新，因為發現您的版本是更新或最新版本。更新過程中止。\n\n點擊電腦螢幕右下角工作列中的[安全地移除硬體]圖示，安全移除硬體，然後拔下USB插頭。</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>這個程式需要使用系統管理權限。</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

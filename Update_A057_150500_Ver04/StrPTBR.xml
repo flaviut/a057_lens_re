@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Informações sobre a versão</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Informações sobre a versão (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Andamento</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Conectar a câmera e o computador</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Verifique a versão</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Transferir dados para a câmera</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Executar a atualização</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Informações sobre a atualização</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Versão atual:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Versão após a atualização:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Avançar</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Executar</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Concluir</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Verificando a conexão do computador e da câmera com a lente colocada para esta atualização. \nAguarde...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Transferindo dados. \nNão desconecte o cabo USB ou desligue a câmera.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Conclua o procedimento a seguir para conectar a câmera com a lente aplicável para esta atualização a um computador com um cabo USB.\n\n1.Ligue a câmera.\n2.Selecione [Ligação USB] em [Configuração] no menu da câmera e verifique se o método de conexão está definido como [Armaz Mass].\nSe você estiver usando uma câmera da série QX, a etapa 2 não será necessária.\n3.Conecte a câmera ao computador com um cabo USB.\n4.Clique no botão [Avançar] quando a conexão tiver sido estabelecida.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Verifique a versão da atualização. \n\nClique no botão [Avançar].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Verifique a versão da [Informação sobre a atualização] no canto esquerdo da parte inferior da tela. \n\nSe não houver problema com a versão, clique no botão [Avançar]. \nÉ impossível cancelar a atualização deste ponto em diante.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Em seguida, execute o processo de atualização na câmera. Verifique a tela da câmera.\nSe você estiver usando uma câmera da série QX, aguarde até que a câmera seja desligada automaticamente.\nQuando o processo de atualização for concluído, feche o software.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>O programa foi parcialmente corrompido. \nFaça novamente o download do programa.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Não foi possível atualizar. \nConclua os procedimentos a seguir para atualizar novamente. \n\n1.Remova o hardware com segurança clicando no ícone [Remover hardware com segurança] na bandeja de tarefas na parte inferior direita da tela do computador. Mantenha o cabo USB conectado ao fazer isto. \n\n2.Se estiver usando a bateria, remova-a da câmera, reinsira-a e ligue a câmera novamente. \n\nSe estiver usando o adaptador CA, remova-o da câmera, reinsira-o e ligue a câmera novamente. \n\n3.Feche o software, reinicie-o e atualize novamente.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>A câmera e o computador podem ter sido desconectados. \n\nVerifique se a câmera e o computador estão conectados pelo cabo USB e clique no botão [Avançar].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Não foi possível encontrar uma câmera aplicável para esta atualização. Verifique os pontos a seguir.\n\n1.Desligue o cabo USB da câmera, selecione [Ligação USB] em [Configuração] no menu da câmera e verifique se o método de conexão está definido como [Armaz Mass].\nSe você estiver usando uma câmera da série QX, a etapa 1 não será necessária.\n2.Verifique se a câmera e o computador estão conectados por meio de um cabo USB.\n3.Após a verificação, clique no botão [Avançar].</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>O nível da bateria da câmera está baixo. Carregue a bateria e recomece do início.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>Há um problema com a bateria da câmera. Troque a bateria e comece do início.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>A bateria está instalada na câmera. Remova a bateria e clique no botão [Avançar].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>O adaptador CA não está conectado à câmera. Conecte o adaptador de CA e clique no botão [Avançar].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>O cartão de memória está inserido na câmera. Remova o cartão de memória e clique no botão [Avançar].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>Os dados estão corrompidos e o processo de atualização será anulado.\nBaixe o programa novamente.\n\nRemova o hardware com segurança clicando no ícone [Remover hardware com segurança] na bandeja de tarefas no canto inferior direito da tela do computador e desconecte o cabo USB.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>A atualização não está disponível para sua lente. O processo de atualização será anulado.\n\nRemova o hardware com segurança clicando no ícone [Remover hardware com segurança] na bandeja de tarefas no canto inferior direito da tela do computador e desconecte o cabo USB.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>A atualização não é necessária porque sua versão é posterior ou é a mais recente. O processo de atualização foi cancelado. \n\nRemova o hardware com segurança clicando no ícone [Remover hardware com segurança] na bandeja de tarefas na parte inferior direita da tela do computador e desconecte o plugue USB.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Este programa requer o uso de autoridade Administrativa.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

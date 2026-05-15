@@ -1,0 +1,30 @@
+794 matches in 3 files:
+
+1469:0::ChTraitsCRT<wchar_t>_>_> @ 004027b0 ======
+15500:0:`vector_deleting_destructor' @ 0040eb93 ======
+decomp_main.c:1:// ====== FUN_00401000 @ 00401000 ======
+decomp_main.c:44:// ====== FUN_004010d0 @ 004010d0 ======
+decomp_main.c:59:// ====== FUN_00401100 @ 00401100 ======
+decomp_main.c:100:// ====== FUN_004011a0 @ 004011a0 ======
+decomp_main.c:139:// ====== FUN_00401230 @ 00401230 ======
+decomp_main.c:151:// ====== FUN_00401250 @ 00401250 ======
+decomp_main.c:199:// ====== FUN_00401320 @ 00401320 ======
+decomp_main.c:237:// ====== FUN_004013a0 @ 004013a0 ======
+decomp_main.c:261:// ====== FUN_00401400 @ 00401400 ======
+decomp_main.c:296:// ====== Catch_All@00401467 @ 00401467 ======
+decomp_main.c:318:// ====== FUN_004014a0 @ 004014a0 ======
+decomp_main.c:373:// ====== Catch_All@0040157a @ 0040157a ======
+decomp_main.c:387:// ====== FUN_00401590 @ 00401590 ======
+decomp_main.c:420:// ====== FUN_004015f0 @ 004015f0 ======
+decomp_main.c:475:// ====== FUN_004016a0 @ 004016a0 ======
+decomp_main.c:589:// ====== FUN_004018e0 @ 004018e0 ======
+decomp_main.c:606:// ====== FUN_00401900 @ 00401900 ======
+decomp_main.c:671:// ====== FUN_004019a0 @ 004019a0 ======
+decomp_main.c:695:// ====== FUN_004019f0 @ 004019f0 ======
+decomp_main.c:718:// ====== FUN_00401a20 @ 00401a20 ======
+decomp_main.c:734:// ====== FUN_00401a40 @ 00401a40 ======
+decomp_main.c:752:// ====== FUN_00401a90 @ 00401a90 ======
+decomp_main.c:763:// ====== FUN_00401aa0 @ 00401aa0 ======
+decomp_main.c:773:// ====== FUN_00401ab0 @ 00401ab0 ======
+decomp_main.c:783:// ====== FUN_00401ac0 @ 00401ac0 ======
+[+767 more]

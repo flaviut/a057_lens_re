@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Version information</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Version information (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Progress</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Connect the camera and the computer</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Check the version</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Transfer data to camera</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Run the update</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Update information</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Current version:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Version after the update:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Next</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Run</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Finish</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Verifying the connection of the computer and the camera with the lens for this update mounted. \nPlease wait...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Transferring data. \nDo not pull the USB cable out or turn off the camera.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Complete the following procedure to connect the camera with lens applicable for this update to a computer with a USB cable. \n\n1. Turn on the camera. \n2. Select [USB Connection] from [Setup] in the camera menu and verify that the connection method is set to [Mass Storage]. \nIf you are using a QX series camera, step 2 is not needed. \n3. Connect the camera to the computer with a USB cable. \n4. Click the [Next] button when the connection has been made.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Check the update version. \n\nClick the [Next] button.</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Verify the version of the [Update information] on the bottom left hand corner of the screen. \n\nIf there is no problem with the version, click the [Next] button. \nIt is impossible to cancel the update from this point forward.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Next, run the update process from the camera. Check the display of the camera. \nIf you are using a QX series camera, wait until the power of the camera turns off automatically. \nWhen the update process completes, close the software.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>The program is partially corrupted. \nDownload the program again.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Could not update. \nComplete the following procedures to update again. \n\n1.Safely remove the hardware by clicking the [Safely Remove Hardware] icon on the task tray at the bottom right of the computer screen. Keep the USB cable connected when doing so. \n\n2.If you use a battery, remove the battery from the camera, reinsert the battery and turn on the camera again. \n\nIf you use an AC adaptor, remove the AC adaptor from the camera, reinsert the AC adaptor and turn on the camera again. \n\n3.Close the software, restart it, and update again.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>The camera and the computer may have been disconnected. \n\nVerify that the camera and the computer are connected by the USB cable and click the [Next] button.</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Could not find a camera applicable for this update. Verify the following points. \n\n1. Disconnect the USB cable from the camera, select [USB Connection] from [Setup] in the camera menu and verify that the connection method is set to [Mass Storage]. \nIf you are using a QX series camera, step 1 is not needed. \n2. Verify that the camera and the computer are connected with a USB cable. \n3. When verified, click the [Next] button.</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>The battery level of the camera is low. Charge the battery and start from the beginning again.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>There is a problem with the battery of the camera. Exchange the battery and start from the beginning.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>The battery is installed in the camera. Remove the battery and click the [Next] button.</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>The AC adaptor is not connected to the camera. Connect the AC adapter and click the [Next] button.</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>The memory card is inserted in the camera. Remove the memory card and click the [Next] button.</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>The data is corrupted and the update process will be aborted. \nDownload the program again. \n\nSafely remove the hardware by clicking the [Safely Remove Hardware] icon on the task tray at the bottom right of the computer screen, and disconnect the USB cable.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>The update is not available for your lens. The update process will be aborted. \n\nSafely remove the hardware by clicking the [Safely Remove Hardware] icon on the task tray at the bottom right of the computer screen, and disconnect the USB cable.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>The update is not required because your version has been found to be later or latest version. The update process is aborted. \n\nSafely remove the hardware by clicking the [Safely Remove Hardware] icon on the task tray at the bottom right of the computer screen, and disconnect the USB plug.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>This program requires Administrative authority to be used.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

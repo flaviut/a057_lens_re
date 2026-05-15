@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Informacja o wersji</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Informacja o wersji (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Postęp</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Podłącz aparat do komputera</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Sprawdź wersję</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Przesyłanie danych do aparatu</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Uruchom aktualizację</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Informacje o uaktualnieniu</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Aktualna wersja:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Wersja po uaktualnieniu:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Następny</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Uruchom</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Zakończ</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Weryfikacja połączenia aparatu z obiektywem i komputera do przeprowadzenia aktualizacji. \nProszę czekać...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Trwa przenoszenie danych. \nProszę nie odłączać kabla USB oraz nie wyłączać aparatu.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Wykonaj poniższe czynności w celu podłączenia aparatu z zamontowanym obiektywem objętym uaktualnieniem do komputera za pomocą kabla USB.\n\n1.Włącz aparat.\n2.Wybierz [Połączenie USB] z menu ekranowego aparatu [Ustawienia] i upewnij się, że metoda podłączenia jest ustawiona na [Pam. masowa].\nW przypadku aparatu z serii QX krok 2 nie jest potrzebny.\n3.Podłącz aparat do komputera za pomocą kabla USB.\n4.Po uzyskaniu połączenia kliknij przycisk [Dalej].</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Sprawdź wersję aktualizacji. \n\nKliknij przycisk [Następny].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Upewnij się co do wersji [Informacji o uaktualnieniu] w dolnym lewym rogu ekranu. \n\nJeżeli nie ma problemów z wersją, kliknij przycisk [Następny]. \nOd tego miejsca anulowanie aktualizacji będzie nie możliwe.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Następnie uruchom w aparacie proces uaktualnienia. Sprawdź wyświetlacz aparatu.\nW przypadku aparatu z serii QX poczekaj na automatyczne wyłączenie zasilania.\nPo zakończeniu procesu uaktualnienia wyłącz oprogramowanie.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>Program jest częściowo uszkodzony. \nProszę ponownie pobrać program.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Nie można zaktualizować. \nW celu powtórzenia aktualizacji należy wykonać następujące czynności. \n\n1.Odłącz urządzenie, klikając ikonę [Bezpieczne usuwanie sprzętu] znajdującą się w prawym dolnym rogu paska zadań ekranu komputera. Podczas tej czynności kabel USB musi być podłączony. \n\n2.Jeśli korzystasz z baterii, wyjmij ją z aparatu, włóż do niego i włącz ponownie aparat. \n\nJeśli korzystasz z zasilacza sieciowego, odłącz go od aparatu, podłącz do niego i włącz ponownie aparat. \n\n3.Zamknij i uruchom ponownie oprogramowanie, a następnie uruchom ponownie aktualizację.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>Aparat i komputer mogą nie być podłączone. \n\nUpewnij się, że aparat i komputer są podłączone za pomocą kabla USB i kliknij na przycisk [Następny].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Nie znaleziono aparatu objętego tym uaktualnieniem. Sprawdź następujące elementy.\n\n1.Odłącz kabel USB od aparatu, wybierz [Połączenie USB] z menu ekranowego aparatu [Ustawienia] i upewnij się, że metoda podłączenia jest ustawiona na [Pam. masowa].\nW przypadku aparatu z serii QX krok 1 nie jest potrzebny.\n2.Upewnij się, że aparat i komputer są podłączone za pomocą kabla USB.\n3.Po upewnieniu się kliknij przycisk [Dalej].</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>Poziom naładowania akumulatora aparatu jest niski. Po naładowaniu baterii powtórz czynności od początku.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>Wystąpił problem z bateriami aparatu. Proszę wymienić baterie i powtórzyć czynności od początku.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>W aparacie jest zainstalowana bateria. Odłącz baterie i kliknij na przycisku [Następny].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>Zasilacz sieciowy nie jest podłączony do aparatu. Podłącz zasilacz sieciowy i kliknij na przycisku [Następny].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>W aparacie jest zainstalowana karta pamięci. Wyjmij kartę pamięci i kliknij przycisku [Następny].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>Dane są uszkodzone i proces uaktualnienia zostanie przerwany.\nPonownie pobierz program.\n\nBezpiecznie odłącz sprzęt, klikając ikonę [Bezpieczne usuwanie sprzętu] na pasku zadań w prawym dolnym rogu ekranu komputera, i odłącz aparat.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>Uaktualnienie nie jest dostępne dla Twojego obiektywu. Proces uaktualnienia zostanie przerwany.\n\nBezpiecznie odłącz sprzęt, klikając ikonę [Bezpieczne usuwanie sprzętu] na pasku zadań w prawym dolnym rogu ekranu komputera, i odłącz aparat.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>Aktualizacja nie jest wymagana, ponieważ jest zainstalowana nowsza lub najnowsza wersja oprogramowania. Proces uaktualnienia zostanie przerwany. \n\nOdłącz bezpiecznie urządzenie, klikając ikonę [Bezpieczne usuwanie sprzętu] znajdującą się w prawym dolnym rogu paska zadań ekranu komputera, a następne odłącz wtyczkę kabla USB.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Musisz mieć uprawnienia Administratora aby użyć tego programu.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

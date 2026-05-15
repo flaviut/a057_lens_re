@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Versie-informatie</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Versie-informatie (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Vooruitgang</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Verbind de camera en de computer</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Controleer de versie</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Gegevens overbrengen naar camera</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Start de update</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Update-informatie</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Huidige versie:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Versie na de update:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Volgende</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Uitvoeren</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Beëindigen</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>De verbinding tussen computer en camera wordt gecontroleerd met de lens voor de update gemonteerd. \nEven geduld...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Gegevensoverdracht bezig. \nTrek de USB-kabel niet uit en schakel de camera niet uit.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Voltooi de onderstaande procedure om de van toepassing zijnde camera met lens voor deze update met een computer via USB-kabel te verbinden.\n\n1.Schakel de camera in.\n2.Selecteer [USB-verbinding] onder [Instellingen] op het menuscherm van de camera en controleer of de verbindingsmethode is ingesteld op [Massaopslag].\nWanneer u een QX series-camera gebruikt, kunt u stap 2 overslaan.\n3.Sluit de camera op de computer aan met de USB-kabel.\n4.Klik op de knop [Volgende] als de verbinding gemaakt is.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Controleer de versie van de update. \n\nKlik op de knop [Volgende].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Controleer de versie van de [Update-informatie] in de hoek onderaan links op het scherm. \n\nAls er geen probleem is met de versie, klikt u op de knop [Volgende]. \nVanaf dit punt is het onmogelijk om de update te annuleren.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Voer vervolgens het updateproces uit met de camera. Kijk naar het scherm van de camera.\nAls u een QX series-camera gebruikt, wacht u tot de camera automatisch uitgeschakeld wordt.\nSluit deze software wanneer het updateproces voltooid is.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>Het programma is deels corrupt. \nDownload het programma opnieuw.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Kan update niet uitvoeren. \nVoltooi de volgende procedures om de update opnieuw uit te voeren. \n\n1.Verwijder de hardware veilig door te klikken op het pictogram [Hardware veilig verwijderen] in het systeemvak onderaan rechts op het computerscherm. Houd de USB-kabel aangesloten terwijl u dat doet. \n\n2.Als u een batterij gebruikt, verwijdert u de batterij uit de camera, plaatst u deze terug en schakelt u de camera opnieuw in. \n\nAls u een netspanningsadapter gebruikt, koppelt u deze los van de camera, sluit u deze opnieuw aan en schakelt u de camera opnieuw in. \n\n3.Sluit en herstart de software en voer de update opnieuw uit.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>De camera en de computer zijn mogelijk losgekoppeld. \n\nControleer of de camera en de computer verbonden zijn met de USB-kabel en klik op de knop [Volgende].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Kon geen voor deze update van toepassing zijnde camera vinden. Controleer de volgende punten.\n\n1.Koppel de USB-kabel los van de camera, selecteer [USB-verbinding] onder [Instellingen] in het menuscherm van de camera en controleer of de verbindingsmethode is ingesteld op [Massaopslag].\nWanneer u een QX series-camera gebruikt, kunt u stap 1 overslaan.\n2.Controleer of de camera en de computer verbonden zijn met de USB-kabel.\n3.Klik op de knop [Volgende] als dat gecontroleerd is.</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>Het batterijniveau van de camera is laag. Laad de batterij op en herstart vanaf het begin.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>Er is een probleem met de batterij van de camera. Verwissel de batterij en herbegin.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>De batterij is in de camera geïnstalleerd. Verwijder de batterij en klik op [Volgende].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>De netspanningsadapter is niet verbonden met de camera. Sluit de netspanningsadapter aan en klik op [Volgende].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>De geheugenkaart is in de camera geplaatst. Verwijder de geheugenkaart en klik op [Volgende].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>De gegevens zijn beschadigd en het updateproces wordt afgebroken.\nDownload het programma opnieuw.\n\nVerwijder de hardware veilig door op het pictogram [Hardware veilig verwijderen] te klikken in het systeemvak onderaan rechts op het computerscherm en koppel de USB-kabel los.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>De update is niet beschikbaar voor uw lens. Het updateproces wordt afgebroken.\n\nVerwijder de hardware veilig door op het pictogram [Hardware veilig verwijderen] te klikken in het systeemvak onderaan rechts op het computerscherm en koppel de USB-kabel los.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>De update is niet nodig omdat uw versie nieuwer of de nieuwste versie is. Het updateproces wordt afgebroken. \n\nVerwijder de hardware veilig door te klikken op het pictogram [Hardware veilig verwijderen] in het systeemvak onderaan rechts op het computerscherm.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Voor dit programma is het gebruik van Beheerautoriteit noodzakelijk.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

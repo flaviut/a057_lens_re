@@ -1,0 +1,44 @@
+﻿<?xml version="1.0" encoding="UTF-8" ?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>バージョン情報</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>バージョン情報 (&amp;A)…</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>進捗状況</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>カメラ本体とパソコン接続</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>バージョン確認</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>アップデート準備</IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>カメラ本体のリセット</IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>カメラ本体へのデータ転送</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>アップデート実行</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>アップデート情報</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>現在のバージョン:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>アップデート後のバージョン:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>次へ</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>実行</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>終了</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>アップデート対象となるレンズを装着したカメラ本体とパソコンの接続を確認しています。\nしばらくお待ちください….</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>データ転送中です。\nUSBケーブルを抜いたり、カメラ本体の電源を切ったりしないでください。</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>以下の手順で、アップデート対象となるレンズを装着したカメラ本体とパソコンをUSBケーブルで接続してください。\n\n1.カメラ本体の電源を入れてください。 \n2.カメラ本体のメニュー→セットアップより「USB接続」を選択し、接続方法が[マスストレージ]となっていることを確認してください。\nQXシリーズのカメラをお使いの場合は手順2は不要です。 \n3.USBケーブルで、カメラ本体とパソコンをつないでください。 \n4.接続が完了したら[次へ]ボタンを押してください。</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>アップデートするバージョンを確認します。\n\n[次へ]ボタンを押してください。</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>画面左下の「アップデート情報」のバージョンを確認してください。\n\nアップデートするバージョンに問題がなければ、[次へ]ボタンを押してください。\n以降はアップデートをキャンセルできません。</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>カメラ本体のリセットを行います。\n以下の手順で作業を進めてください。\n\n1.安全にカメラを取り外すために、メモリーカード、またはドライブのアイコンをごみ箱にドラッグ＆ドロップしてください。この時、USBケーブルは接続した状態のままにしてください。\n2.カメラ本体の画面より、[実行]を選択してください。カメラ本体の画面が消えます。\n3.[次へ]ボタンを押してください。</IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>[実行]ボタンを押すと、アップデートを開始します。\n\nアップデート中はUSBケーブルを抜いたり、カメラ本体の電源を切ったりしないでください。</IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>続けて、カメラ本体でアップデート処理を行います。カメラ本体の表示をご覧ください。 \nQXシリーズのカメラをお使いの場合、カメラ本体の電源が自動的に切れるまでお待ちください。\nカメラ本体でのアップデート処理が終わりましたら、このソフトウェアを終了してください。</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>プログラムの一部が壊れています。\nプログラムをダウンロードし直してください。</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>アップデートできませんでした。\n以下の手順に従ってアップデートをやり直してください。\n\n1.パソコン画面右下のタスクトレイにある、「ハードウェアの安全な取り外し」アイコンから安全な取り外しを行ってください。この時、USBケーブルは接続した状態のままにしてください。\n\n2.バッテリーをご使用の方は、カメラ本体からバッテリーを一旦取り外し、再びバッテリーを装着して電源を入れてください。\n\nACアダプターをご使用の方は、カメラ本体からACアダプターを一旦抜き、再びACアダプターを接続して電源を入れてください。\n\n3.このソフトウェアを一旦終了し、もう一度起動して再度アップデートを行ってください。</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>カメラ本体とパソコンの接続が解除された可能性があります。\n\nカメラ本体とパソコンがUSBケーブルでつながっていることを確認してから、[次へ]ボタンを押してください。</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>アップデートに使用できるカメラ本体が検出できませんでした。以下の点を確認してください。\n\n1.カメラからUSBケーブルを一旦外して、カメラ本体のメニュー→セットアップより「USB接続」を選択し、接続方法が[マスストレージ]となっていることを確認してください。\nQXシリーズのカメラをお使いの場合は手順1は不要です。\n2.カメラ本体とパソコンがUSBケーブルでつながっていることを確認してください。\n3.確認できたら、[次へ]ボタンを押してください。</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>アップデートの準備ができていません。\n以下の点を確認してください。\n\n1.カメラ本体とパソコンがUSBケーブルでつながっていることを確認してください。\n2.カメラ本体の画面上に「カメラのリセットを行います」がでている時は、[OK]を選択し、カメラ本体の画面が消えたことを確認してください。\n3.確認できたら、[次へ]ボタンを押してください。</IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>アップデートの準備ができていません。\n以下の手順で作業を進めてください。\n\n1.安全にカメラを取り外すために、メモリーカード、またはドライブのアイコンをごみ箱にドラッグ＆ドロップしてください。この時、USBケーブルは接続した状態のままにしてください。\n\n2.カメラ本体の画面で[実行]を選択し、カメラ本体の画面が消えたことを確認してください。\n\n3.[次へ]ボタンを押してください。</IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>カメラ本体のバッテリー残量が不足しています。バッテリーの充電を行い、はじめからやり直してください。</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>カメラ本体のバッテリーに異常があります。バッテリーを交換してから、はじめからやり直してください。</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>カメラ本体にバッテリーが装着されています。バッテリーを外してから[次へ]ボタンを押してください。</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>カメラ本体にACアダプターが接続されていません。ACアダプターを接続してから[次へ]ボタンを押してください。</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>ハンディカムにディスクが挿入されています。ディスクを取り出してから[次へ]ボタンを押してください。</IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>カメラ本体にメモリーカードが挿入されています。メモリーカードを取り出してから[次へ]ボタンを押してください。</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>データが壊れている為、アップデートを終了します。\nプログラムをダウンロードし直してください。\n\nパソコン画面右下のタスクトレイにある、「ハードウェアの安全な取り外し」アイコンから安全な取り外しを行い、USB接続を解除してください。</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>アップデート対象のレンズではありません。アップデートを終了します。\n\nパソコン画面右下のタスクトレイにある、「ハードウェアの安全な取り外し」アイコンから安全な取り外しを行い、USB接続を解除してください。</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>同一バージョン又はダウンバージョンの為、アップデートする必要がありません。アップデートを終了します。\n\nパソコン画面右下のタスクトレイにある、「ハードウェアの安全な取り外し」アイコンから安全な取り外しを行い、USB接続を解除してください。</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>このプログラムを使用するには、管理者権限が必要です。</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

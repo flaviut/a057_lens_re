@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Informations de version</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Informations de version (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Déroulement</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Connectez l'app. photo et l'ordinateur</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Vérifiez la version</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Transférer les données vers l'appareil photo</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Exécutez la mise à jour</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Informations de mise à jour</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Version actuelle :</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Version après la mise à jour :</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Suivant</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Exécuter</IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Terminer</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Vérification de la connexion de l'ordinateur et de l'appareil photo avec objectif monté. \nPatientez...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Transfert des données. \nNe débranchez pas le câble USB et n'éteignez pas l'appareil photo.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Suivez la procédure ci-dessous pour connecter l'appareil photo, équipé de l'objectif correspondant à cette mise à jour, à un ordinateur via un câble USB.\n\n1.Allumez l'appareil photo.\n2.Sélectionnez [Connexion USB] sous [Réglage] dans le menu de l'appareil photo et vérifiez si la méthode de connexion est bien [Stock.de mass].\nSi vous utilisez un appareil photo de la série QX, l'étape 2 n'est pas nécessaire.\n3.Connectez l'appareil photo à l'ordinateur à l'aide d'un câble USB.\n4.Cliquez sur le bouton [Suivant] une fois la connexion établie.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Vérifiez la version de la mise à jour. \n\nCliquez sur le bouton [Suivant].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Vérifiez la version des [Informations de mise à jour] dans le coin inférieur gauche de l'écran. \n\nSi la version est correcte, cliquez sur le bouton [Suivant]. \nEnsuite, il est impossible d'annuler la mise à jour.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Exécutez ensuite le processus de mise à jour depuis l'appareil photo. Vérifiez l'écran de l'appareil photo.\nSi vous utilisez un appareil photo de la série QX, attendez que l'appareil photo se mette automatiquement hors tension.\nLorsque le processus de mise à jour se termine, fermez le logiciel.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>Le programme est partiellement endommagé. \nTéléchargez de nouveau le programme.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Mise à jour impossible. \nSuivez les procédures ci-dessous pour relancer la mise à jour. \n\n1.Retirez le périphérique en toute sécurité en cliquant sur l'icône [Retirer le périphérique en toute sécurité] dans la barre des tâches, dans le coin inférieur droit de l'écran de l'ordinateur. Ne débranchez pas le câble USB. \n\n2.Si vous utilisez une batterie, retirez-la de l'appareil photo, réinsérez-la, puis rallumez l'appareil photo. \n\nSi vous utilisez un adaptateur secteur, retirez-le de l'appareil photo, réinsérez-le, puis rallumez l'appareil photo. \n\n3.Fermez le logiciel, redémarrez-le et relancez la mise à jour.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>L'appareil photo et l'ordinateur ont peut-être été déconnectés. \n\nVérifiez si l'appareil photo et l'ordinateur sont connectés à l'aide du câble USB, puis cliquez sur le bouton [Suivant].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Impossible de trouver un appareil photo concerné par cette mise à jour. Vérifiez les points suivants.\n\n1.Déconnectez le câble USB de l'appareil photo, sélectionnez [Connexion USB] sous [Réglage] dans le menu de l'appareil photo et vérifiez que la méthode de connexion est réglée sur [Stock.de mass].\nSi vous utilisez un appareil photo de la série QX, l'étape 1 n'est pas nécessaire.\n2.Vérifiez que l'appareil photo et l'ordinateur sont connectés à l'aide d'un câble USB.\n3.Une fois la vérification effectuée, cliquez sur le bouton [Suivant].</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>Le niveau de la batterie de l'appareil photo est faible. Chargez la batterie et recommencez depuis le début.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>La batterie de l'appareil photo présente un problème. Remplacez-la et recommencez depuis le début.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>La batterie est installée dans l'appareil photo. Retirez la batterie et cliquez sur le bouton [Suivant].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>L'adaptateur secteur n'est pas connecté à l'appareil photo. Connectez l'adaptateur secteur et cliquez sur le bouton [Suivant].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>La carte mémoire est insérée dans l'appareil photo. Retirez la carte mémoire et cliquez sur le bouton [Suivant].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>Les données sont endommagées et le processus de mise à jour va être abandonné.\nTéléchargez de nouveau le programme.\n\nRetirez le périphérique en toute sécurité en cliquant sur l'icône [Retirer le périphérique en toute sécurité] de la barre des tâches, située dans le coin inférieur droit de l'écran de l'ordinateur, et déconnectez le câble USB.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>La mise à jour n'est pas disponible pour votre objectif. Le processus de mise à jour va être abandonné.\n\nRetirez le périphérique en toute sécurité en cliquant sur l'icône [Retirer le périphérique en toute sécurité] de la barre des tâches, située dans le coin inférieur droit de l'écran de l'ordinateur, et déconnectez le câble USB.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>La mise à jour n'est pas nécessaire car votre version est une version ultérieure ou la version la plus récente. La mise à jour est abandonnée. \n\nRetirez le périphérique en toute sécurité en cliquant sur l'icône [Retirer le périphérique en toute sécurité] dans la barre des tâches, dans le coin inférieur droit de l'écran de l'ordinateur, puis débranchez la prise USB.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Ce programme nécessite les droits d'administrateur pour fonctionner.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>

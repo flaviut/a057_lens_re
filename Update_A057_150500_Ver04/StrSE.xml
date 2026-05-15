@@ -1,0 +1,44 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<FIRMUP_RESOURCE>
+	<STRING_TABLE>
+		<IDS_VERSION_INFO_DLG_TITLE>Versioninformation</IDS_VERSION_INFO_DLG_TITLE>
+		<IDS_VERSION_INFO_SYSMENYU>Versioninformation (&amp;A)...</IDS_VERSION_INFO_SYSMENYU>
+		<IDS_ITEM_TITLE>Arbetsförlopp</IDS_ITEM_TITLE>
+		<IDS_ITEM_HARD_CONNECT>Anslut kameran och datorn</IDS_ITEM_HARD_CONNECT>
+		<IDS_ITEM_VERSION_CHK>Kontrollera version</IDS_ITEM_VERSION_CHK>
+		<IDS_ITEM_UPDATE_PRE>  </IDS_ITEM_UPDATE_PRE>
+		<IDS_ITEM_HARD_RESET>  </IDS_ITEM_HARD_RESET>
+		<IDS_ITEM_UPDATE_EXEC>Överföra data till kameran</IDS_ITEM_UPDATE_EXEC>
+		<IDS_ITEM_UPDATE_FINISH>Kör uppgraderingen</IDS_ITEM_UPDATE_FINISH>
+		<IDS_UPDATE_INFO_TITLE>Uppgraderingsinformation</IDS_UPDATE_INFO_TITLE>
+		<IDS_UPDATE_INFO_OLD_VER>Aktuell version:</IDS_UPDATE_INFO_OLD_VER>
+		<IDS_UPDATE_INFO_NEW_VER>Version efter uppgradering:</IDS_UPDATE_INFO_NEW_VER>
+		<IDS_BTN_NEXT>Nästa</IDS_BTN_NEXT>
+		<IDS_BTN_EXEC>Kör </IDS_BTN_EXEC>
+		<IDS_BTN_FINISH>Slutför</IDS_BTN_FINISH>
+		<IDS_STATUS_HARD_CONNECT>Bekräftar anslutningen av datorn och kameran med objektivet för denna uppgradering monterat. \nVänligen vänta...</IDS_STATUS_HARD_CONNECT>
+		<IDS_STATUS_UPDATE_EXEC>Överför data. \nDra inte ut USB-kabeln eller stäng av kameran.</IDS_STATUS_UPDATE_EXEC>
+		<IDS_SUCCESS_FIRM_CHK>Gör följande om du vill ansluta kameran med objektiv, och som är giltig för denna uppdatering, till en dator med en USB-kabel.\n\n1.Slå på kameran.\n2.Välj [USB-anslutning] under [Installation] i kameramenyn och bekräfta att anslutningsmetoden är inställd på [Massminne].\nOm du använder en kamera ur QX-serien kan du hoppa över steg 2.\n3.Anslut kameran till datorn med en USB-kabel.\n4.Klicka på knappen [Nästa] när anslutningen har gjorts.</IDS_SUCCESS_FIRM_CHK>
+		<IDS_SUCCESS_HARD_CONNECT>Kontrollera uppdateringsversionen. \n\nKlicka på knappen [Nästa].</IDS_SUCCESS_HARD_CONNECT>
+		<IDS_SUCCESS_VERSION_CHK>Bekräfta versionen av [Uppgraderingsinformation] längst ner till vänster på skärmen. \n\nOm inget problem finns med versionen klickar du på knappen [Nästa]. \nDet går inte längre att avbryta uppgradering.</IDS_SUCCESS_VERSION_CHK>
+		<IDS_SUCCESS_UPDATE_PRE>  </IDS_SUCCESS_UPDATE_PRE>
+		<IDS_SUCCESS_HARD_RESET>  </IDS_SUCCESS_HARD_RESET>
+		<IDS_SUCCESS_UPDATE_EXEC>Kör därefter uppdateringen från kameran. Kontrollera kamerans bildskärm.\nOm du använder en kamera ur QX-serien ska du vänta tills strömmen till kameran stängs av automatiskt.\nStäng programvaran när uppdateringen är klar.</IDS_SUCCESS_UPDATE_EXEC>
+		<IDS_ERR_FIRM_CHK>Programmet är delvis förvrängt. \nLadda hem programmet igen.</IDS_ERR_FIRM_CHK>
+		<IDS_ERR_UPDATE_FINISH>Det gick inte att uppdatera. \nGör följande om du vill utföra uppdateringen igen: \n\n1.Ta bort maskinvara på ett säkert sätt genom att klicka på ikonen [Säker borttagning av maskinvara] i aktivitetsfältet längst ner till höger på datorskärmen. Låt USB-kabeln vara inkopplad när du gör detta. \n\n2.Om du använder ett batteri tar du ur det från kameran, sätter in det på nytt och startar sedan kameran igen. \n\nOm du använder en nätadapter tar du ur den från kameran, sätter in den på nytt och startar sedan kameran igen. \n\n3.Stäng programvaran, starta om den och uppdatera igen.</IDS_ERR_UPDATE_FINISH>
+		<IDS_ERR_USB_DISCONNECT>Kameran och datorn kan vara frånkopplade. \n\nBekräfta att kameran och datorn är anslutna via USB-kabeln och klicka på knappen [Nästa].</IDS_ERR_USB_DISCONNECT>
+		<IDS_ERR_DEV_NOT_EXIST>Hittade ingen kamera som är giltig för den här uppdateringen. Bekräfta följande punkter.\n\n1.Koppla bort USB-kabeln från kameran, välj [USB-anslutning] under [Installation] i kameramenyn och bekräfta att anslutningsmetoden är inställd på [Massminne].\nOm du använder en kamera ur QX-serien kan du hoppa över steg 1.\n2.Bekräfta att kameran och datorn är anslutna med en USB-kabel.\n3.Klicka på knappen [Nästa] när det bekräftats.</IDS_ERR_DEV_NOT_EXIST>
+		<IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>  </IDS_ERR_DEV_NOT_EXIST_RESET_TIMEOUT>
+		<IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>  </IDS_ERR_DEV_NOT_EXIST_SAFE_DETACH>
+		<IDS_ERR_STATUS_LOW_BATT>Batterinivån på kameran är låg. Byt batteriet och starta om från början igen.</IDS_ERR_STATUS_LOW_BATT>
+		<IDS_ERR_STATUS_BAD_BATT>Ett problem har uppstått med kamerans batteri. Byt batteriet och starta från början.</IDS_ERR_STATUS_BAD_BATT>
+		<IDS_ERR_STATUS_ATTACH_BATT>Batteriet sitter i kameran. Avlägsna batteriet och klicka på knappen [Nästa].</IDS_ERR_STATUS_ATTACH_BATT>
+		<IDS_ERR_STATUS_UNPLG_ACV>Nätadaptern är inte ansluten till kameran. Anslut nätkabeln och klicka på knappen [Nästa].</IDS_ERR_STATUS_UNPLG_ACV>
+		<IDS_ERR_STATUS_REMAIN_DISC>  </IDS_ERR_STATUS_REMAIN_DISC>
+		<IDS_ERR_STATUS_REMAIN_MS>Minneskortet sitter i kameran. Avlägsna minneskortet och klicka på knappen [Nästa].</IDS_ERR_STATUS_REMAIN_MS>
+		<IDS_ERR_STATUS_INVALID_DATA>Data är skadade och uppdateringen kommer att avbrytas.\nHämta programmet igen.\n\nTa bort maskinvaran säkert genom att klicka på ikonen [Säker borttagning av maskinvara] i aktivitetsfältet längst nere till höger på datorskärmen och koppla ur USB-kabeln.</IDS_ERR_STATUS_INVALID_DATA>
+		<IDS_ERR_STATUS_INVALID_MODEL>Uppdateringen är inte tillgänglig för ditt objektiv. Uppdateringen avbröts.\n\nTa bort maskinvaran säkert genom att klicka på ikonen [Säker borttagning av maskinvara] i aktivitetsfältet längst nere till höger på datorskärmen och koppla ur USB-kabeln.</IDS_ERR_STATUS_INVALID_MODEL>
+		<IDS_ERR_STATUS_INVALID_VERSION>Uppdatering krävs inte eftersom du redan har en senare version eller den senaste versionen. Uppgraderingsförfarandet avbröts. \n\nTa bort maskinvara på ett säkert sätt genom att klicka på ikonen [Säker borttagning av maskinvara] i aktivitetsfältet längst ner till höger på datorskärmen och koppla från USB-kontakten.</IDS_ERR_STATUS_INVALID_VERSION>
+		<IDS_ERR_NOT_ADMIN>Detta program kräver administrationsbehörighet för användning.</IDS_ERR_NOT_ADMIN>
+	</STRING_TABLE>
+</FIRMUP_RESOURCE>
